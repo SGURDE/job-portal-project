@@ -1,4 +1,4 @@
-# Job Portal - Complete Full-Stack Application
+## Job Portal - Complete Full-Stack Application
 
 A complete job portal application similar to Naukri/LinkedIn built with React.js, Node.js, Express.js, and MongoDB.
 
